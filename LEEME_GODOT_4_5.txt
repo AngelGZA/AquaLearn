@@ -1,0 +1,14 @@
+AquaLearn - versión compatible con Godot 4.5
+
+Cómo abrir:
+1. Descomprime este ZIP.
+2. Abre Godot 4.5.
+3. Elige Importar / Import Project.
+4. Selecciona el archivo project.godot dentro de la carpeta AquaLearn_Godot45_compat.
+5. Abre el proyecto. Godot regenerará la carpeta .godot automáticamente.
+
+Notas:
+- Se quitó la carpeta .godot generada por otra versión para evitar conflictos.
+- Se cambió config/features de 4.6 a 4.5.
+- La escena principal y los autoloads usan rutas res:// en vez de uid:// para que Godot 4.5 lo importe mejor.
+- Se quitó el subproyecto de prueba nuevo-proyecto-de-juego y archivos temporales .tmp.

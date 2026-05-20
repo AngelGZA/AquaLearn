@@ -1,0 +1,235 @@
+[gd_scene format=3 uid="uid://bmimnvhn4c55v"]
+
+[ext_resource type="Script" uid="uid://mlqwhcr7b5aw" path="res://scripts/Dashboard.gd" id="1_4r3hn"]
+[ext_resource type="Texture2D" uid="uid://cax5lb6506og" path="res://assets/backgrounds/Dashboard.jpeg" id="1_lkrq2"]
+[ext_resource type="Texture2D" uid="uid://bwn8g2py3s1my" path="res://assets/ui/Regresarbtn.png" id="3_vjk6i"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.0156863, 0.18039216, 0.23529412, 0.72)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.70980394, 0.9411765, 1, 0.65)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+corner_detail = 16
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 14
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(0.03529412, 0.2901961, 0.36078432, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.7137255, 0.95686275, 1, 0.45)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+corner_detail = 12
+shadow_color = Color(0, 0, 0, 0.2)
+shadow_size = 8
+shadow_offset = Vector2(0, 2)
+
+[node name="Dashboard" type="Control" unique_id=2027178369]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4r3hn")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1553664221]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.99998474
+offset_top = 1.0000153
+offset_right = 265.937
+offset_bottom = 305.5514
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.83196664, 0.70567465)
+mouse_filter = 2
+texture = ExtResource("1_lkrq2")
+stretch_mode = 1
+
+[node name="DashboardPanel" type="Panel" parent="." unique_id=1009493843]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 126.0
+offset_right = 1224.0
+offset_bottom = 646.0
+scale = Vector2(0.73529, 0.7424239)
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="DashMargin" type="MarginContainer" parent="DashboardPanel" unique_id=1234997126]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 20.0
+offset_right = -24.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DashVBox" type="VBoxContainer" parent="DashboardPanel/DashMargin" unique_id=596536137]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="DashTitle" type="Label" parent="DashboardPanel/DashMargin/DashVBox" unique_id=1374576637]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9411765, 0.9764706, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Top jugadores"
+horizontal_alignment = 1
+
+[node name="DashScroll" type="ScrollContainer" parent="DashboardPanel/DashMargin/DashVBox" unique_id=89983756]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="DashList" type="VBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll" unique_id=2047155126]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="DashRowTemplate" type="Panel" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList" unique_id=2033309549]
+visible = false
+custom_minimum_size = Vector2(0, 136)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="CardMargin" type="MarginContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate" unique_id=1533255049]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_top = 14.0
+offset_right = -18.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CardVBox" type="VBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin" unique_id=195991885]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Top" type="HBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox" unique_id=1791119147]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Rank" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Top" unique_id=571980839]
+custom_minimum_size = Vector2(52, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9607843, 0.6784314, 1)
+theme_override_font_sizes/font_size = 24
+text = "#1"
+
+[node name="Name" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Top" unique_id=1730689552]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Jugador"
+
+[node name="BestBadge" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Top" unique_id=360485061]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7372549, 1, 0.8392157, 1)
+theme_override_font_sizes/font_size = 20
+text = "0 pts"
+horizontal_alignment = 2
+
+[node name="Stats" type="HBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox" unique_id=1070199258]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="StatPoints" type="VBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats" unique_id=171846733]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PointsTitle" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatPoints" unique_id=1071416353]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72156864, 0.91764706, 1, 0.78)
+theme_override_font_sizes/font_size = 14
+text = "Puntos"
+
+[node name="Best" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatPoints" unique_id=674681585]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "0"
+
+[node name="StatGames" type="VBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats" unique_id=178321857]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GamesTitle" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatGames" unique_id=2116064580]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72156864, 0.91764706, 1, 0.78)
+theme_override_font_sizes/font_size = 14
+text = "Partidas"
+
+[node name="Games" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatGames" unique_id=1189133156]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "0"
+
+[node name="StatAccuracy" type="VBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats" unique_id=1009818177]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="AccuracyTitle" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatAccuracy" unique_id=1304932959]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72156864, 0.91764706, 1, 0.78)
+theme_override_font_sizes/font_size = 14
+text = "Precisión"
+
+[node name="Accuracy" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatAccuracy" unique_id=2147218504]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "0%"
+
+[node name="StatLastPlayed" type="VBoxContainer" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats" unique_id=1222612125]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LastPlayedTitle" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatLastPlayed" unique_id=1401289534]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72156864, 0.91764706, 1, 0.78)
+theme_override_font_sizes/font_size = 14
+text = "Última sesión"
+
+[node name="LastPlayed" type="Label" parent="DashboardPanel/DashMargin/DashVBox/DashScroll/DashList/DashRowTemplate/CardMargin/CardVBox/Stats/StatLastPlayed" unique_id=223463979]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "-"
+autowrap_mode = 3
+
+[node name="BackBtn" type="TextureButton" parent="." unique_id=1926998635]
+layout_mode = 0
+offset_left = 1098.0
+offset_top = 21.0
+offset_right = 1226.0
+offset_bottom = 101.0
+texture_normal = ExtResource("3_vjk6i")
+texture_pressed = ExtResource("3_vjk6i")
+texture_hover = ExtResource("3_vjk6i")
+
+[connection signal="pressed" from="BackBtn" to="." method="_on_back_btn_pressed"]

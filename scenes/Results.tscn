@@ -1,0 +1,369 @@
+[gd_scene format=3 uid="uid://yethw0x6d02"]
+
+[ext_resource type="Script" uid="uid://f2du8munoneh" path="res://scripts/Results.gd" id="1_results"]
+[ext_resource type="Texture2D" uid="uid://k7prmlptspri" path="res://assets/backgrounds/Fondo_results.jpeg" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://dt6ek81q0sot6" path="res://assets/sprites/Pez_azul.png" id="3_fish"]
+[ext_resource type="Texture2D" uid="uid://bibofes8xbyij" path="res://assets/sprites/Pez_dorado.png" id="4_goldfish"]
+[ext_resource type="Texture2D" uid="uid://dpfrg1pu3k25i" path="res://assets/sprites/Basura.png" id="5_trash"]
+[ext_resource type="Texture2D" uid="uid://bvwblb6uil37t" path="res://assets/ui/burbuja porcentaje.png" id="6_yyhqm"]
+[ext_resource type="Texture2D" uid="uid://b4y3xv4m572tt" path="res://assets/ui/boton volver a jugar.png" id="7_0otbe"]
+[ext_resource type="Texture2D" uid="uid://dvs8jh5ngf23f" path="res://assets/ui/menu principal.png" id="8_kxoxp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_badge"]
+bg_color = Color(0.35686275, 0.73333335, 0.9411765, 0.95)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 0.55)
+corner_radius_top_left = 80
+corner_radius_top_right = 80
+corner_radius_bottom_right = 80
+corner_radius_bottom_left = 80
+corner_detail = 20
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 18
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_box"]
+bg_color = Color(1, 1, 1, 0.35)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.32156864, 0.21568628, 0.14117648, 0.25)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+corner_detail = 18
+
+[sub_resource type="Gradient" id="Gradient_pollution"]
+offsets = PackedFloat32Array(0, 0.45, 0.75, 1)
+colors = PackedColorArray(0.18039216, 0.8, 0.44313726, 1, 0.94509804, 0.76862746, 0.05882353, 1, 0.9019608, 0.49411765, 0.13333334, 1, 0.9058309, 0.29748532, 0.2347951, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pollution"]
+gradient = SubResource("Gradient_pollution")
+width = 512
+height = 40
+
+[node name="Results" type="Control" unique_id=796235378]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_results")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1009800088]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+scale = Vector2(0.83402896, 0.7036328)
+mouse_filter = 2
+texture = ExtResource("2_bg")
+stretch_mode = 1
+
+[node name="Subtitle" type="Label" parent="." unique_id=1565275387]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 119.0
+offset_right = 1058.0
+offset_bottom = 158.0
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 28
+text = "Resumen de la misión"
+horizontal_alignment = 1
+
+[node name="ScrollContent" type="Control" parent="." unique_id=560775774]
+layout_mode = 1
+anchor_left = 0.2
+anchor_top = 0.19
+anchor_right = 0.8
+anchor_bottom = 0.78
+offset_left = 59.0
+offset_top = 12.199997
+offset_right = 59.0
+offset_bottom = 12.200012
+
+[node name="Margin" type="MarginContainer" parent="ScrollContent" unique_id=1328970952]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 26.0
+offset_top = 20.0
+offset_right = -26.0
+offset_bottom = -18.0
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContent/Margin" unique_id=774829865]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TopRow" type="HBoxContainer" parent="ScrollContent/Margin/VBox" unique_id=945591464]
+layout_mode = 2
+theme_override_constants/separation = 26
+
+[node name="Left" type="VBoxContainer" parent="ScrollContent/Margin/VBox/TopRow" unique_id=928403535]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Badge" type="Panel" parent="ScrollContent/Margin/VBox/TopRow/Left" unique_id=1380994729]
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_badge")
+
+[node name="TextureRect" type="TextureRect" parent="ScrollContent/Margin/VBox/TopRow/Left/Badge" unique_id=432492240]
+layout_mode = 0
+offset_left = -181.0
+offset_top = -80.0
+offset_right = 1355.0
+offset_bottom = 944.0
+scale = Vector2(0.34171328, 0.3515879)
+texture = ExtResource("6_yyhqm")
+
+[node name="Percent" type="Label" parent="ScrollContent/Margin/VBox/TopRow/Left/Badge" unique_id=850203541]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -2.0
+offset_right = 8.0
+offset_bottom = -2.000061
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.35)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 4
+theme_override_font_sizes/font_size = 50
+text = "0%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressTitle" type="Label" parent="ScrollContent/Margin/VBox/TopRow/Left" unique_id=1131797196]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 22
+text = "Progreso"
+horizontal_alignment = 1
+
+[node name="ProgressMsg" type="Label" parent="ScrollContent/Margin/VBox/TopRow/Left" unique_id=288502872]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.11372549, 0.3882353, 0.2, 1)
+theme_override_font_sizes/font_size = 22
+text = "¡Buen trabajo!"
+horizontal_alignment = 1
+
+[node name="RewardsBox" type="Panel" parent="ScrollContent/Margin/VBox" unique_id=1052880022]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_box")
+
+[node name="RewardsMargin" type="MarginContainer" parent="ScrollContent/Margin/VBox/RewardsBox" unique_id=408873739]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = 12.0
+offset_right = -14.0
+offset_bottom = -12.0
+
+[node name="VBox" type="VBoxContainer" parent="ScrollContent/Margin/VBox/RewardsBox/RewardsMargin" unique_id=1846095772]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Rewards" type="HBoxContainer" parent="ScrollContent/Margin/VBox/RewardsBox/RewardsMargin/VBox" unique_id=2065902220]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="PollutionTitle" type="Label" parent="ScrollContent/Margin/VBox" unique_id=889022825]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 22
+text = "Nivel de Contaminación del Mar"
+horizontal_alignment = 1
+
+[node name="PollutionBar" type="TextureProgressBar" parent="ScrollContent/Margin/VBox" unique_id=1932774209]
+custom_minimum_size = Vector2(0, 26)
+layout_mode = 2
+texture_progress = SubResource("GradientTexture2D_pollution")
+
+[node name="PollutionLevels" type="HBoxContainer" parent="ScrollContent/Margin/VBox" unique_id=234178790]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Low" type="Label" parent="ScrollContent/Margin/VBox/PollutionLevels" unique_id=514776353]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 18
+text = "Bajo"
+
+[node name="Mid" type="Label" parent="ScrollContent/Margin/VBox/PollutionLevels" unique_id=1191327672]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 18
+text = "Medio"
+horizontal_alignment = 1
+
+[node name="High" type="Label" parent="ScrollContent/Margin/VBox/PollutionLevels" unique_id=1049775506]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 18
+text = "Alto"
+horizontal_alignment = 2
+
+[node name="PollutionLabel" type="Label" parent="ScrollContent/Margin/VBox" unique_id=2027713795]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 20
+text = "Contaminación final: 0%"
+horizontal_alignment = 1
+
+[node name="BtnReintentar" type="TextureButton" parent="." unique_id=1579931842]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 0
+offset_left = 139.0
+offset_top = 460.00003
+offset_right = 1675.0
+offset_bottom = 1484.0
+scale = Vector2(0.37796223, 0.38102326)
+size_flags_horizontal = 3
+focus_neighbor_right = NodePath("../BtnContinuar")
+texture_normal = ExtResource("7_0otbe")
+texture_pressed = ExtResource("7_0otbe")
+texture_hover = ExtResource("7_0otbe")
+
+[node name="BtnContinuar" type="TextureButton" parent="." unique_id=1827702096]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 0
+offset_left = 581.0
+offset_top = 420.99997
+offset_right = 2117.0
+offset_bottom = 1445.0
+scale = Vector2(0.39726204, 0.4581773)
+size_flags_horizontal = 3
+focus_neighbor_left = NodePath("../BtnReintentar")
+texture_normal = ExtResource("8_kxoxp")
+texture_pressed = ExtResource("8_kxoxp")
+texture_hover = ExtResource("8_kxoxp")
+
+[node name="HistoryText" type="Label" parent="." unique_id=1426716602]
+layout_mode = 0
+offset_left = 405.0
+offset_top = 417.0
+offset_right = 3800.0
+offset_bottom = 440.0
+theme_override_colors/font_color = Color(0.25, 0.25, 0.25, 1)
+theme_override_font_sizes/font_size = 16
+
+[node name="Right" type="VBoxContainer" parent="." unique_id=1089338691]
+layout_mode = 0
+offset_left = 559.0
+offset_top = 162.0
+offset_right = 1089.0
+offset_bottom = 404.0
+scale = Vector2(0.6895115, 0.79267466)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="ObjectivesTitle" type="Label" parent="Right" unique_id=27507418]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 28
+text = "Objetivos completados"
+
+[node name="ObjectivesList" type="VBoxContainer" parent="Right" unique_id=784496832]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ObjectiveRowTemplate" type="HBoxContainer" parent="Right/ObjectivesList" unique_id=598099126]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Check" type="Label" parent="Right/ObjectivesList/ObjectiveRowTemplate" unique_id=1886044074]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2, 0.8, 0.35, 1)
+theme_override_font_sizes/font_size = 25
+text = "✓"
+
+[node name="ObjName" type="Label" parent="Right/ObjectivesList/ObjectiveRowTemplate" unique_id=1991914016]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 22
+text = "Materia"
+
+[node name="ObjCount" type="Label" parent="Right/ObjectivesList/ObjectiveRowTemplate" unique_id=1114294593]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 22
+text = "0/0"
+
+[node name="GoldIcon" type="TextureRect" parent="." unique_id=1733189203]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 0
+offset_left = 547.0
+offset_top = 336.00003
+offset_right = 2083.0
+offset_bottom = 1360.0
+scale = Vector2(0.08027695, 0.09968353)
+texture = ExtResource("4_goldfish")
+stretch_mode = 5
+
+[node name="ScoreText" type="Label" parent="." unique_id=1833650680]
+layout_mode = 0
+offset_left = 657.0
+offset_top = 371.0
+offset_right = 747.0
+offset_bottom = 399.0
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 20
+text = "Puntos: 0"
+
+[node name="TrashIcon" type="TextureRect" parent="." unique_id=478984522]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 0
+offset_left = 741.0
+offset_top = 332.0
+offset_right = 2277.0
+offset_bottom = 1356.0
+scale = Vector2(0.07652272, 0.10698232)
+texture = ExtResource("5_trash")
+stretch_mode = 5
+
+[node name="TrashText" type="Label" parent="." unique_id=1370817311]
+layout_mode = 0
+offset_left = 840.0
+offset_top = 375.0
+offset_right = 1528.0
+offset_bottom = 403.0
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.21960784, 0.14901961, 0.09803922, 1)
+theme_override_font_sizes/font_size = 20
+text = "Basura: 0"
+
+[node name="FishMarker" type="TextureRect" parent="." unique_id=1997651051]
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 0
+offset_left = 282.0
+offset_top = 451.99997
+offset_right = 1818.0
+offset_bottom = 1476.0
+scale = Vector2(0.08398107, 0.09328504)
+texture = ExtResource("3_fish")
+stretch_mode = 5
+
+[connection signal="pressed" from="BtnReintentar" to="." method="_on_btn_reintentar_pressed"]
+[connection signal="pressed" from="BtnContinuar" to="." method="_on_btn_continuar_pressed"]

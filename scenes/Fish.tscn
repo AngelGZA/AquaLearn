@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bthbtllhsm4sj"]
+
+[ext_resource type="Script" uid="uid://dm7yxpece025y" path="res://scripts/FishEntity.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dt6ek81q0sot6" path="res://assets/sprites/Pez_azul.png" id="2_431eu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 38.0
+
+[node name="TrashItem" type="CharacterBody2D" unique_id=1324915989]
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1325587380]
+shape = SubResource("CircleShape2D_1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=951854771]
+z_index = 1
+z_as_relative = false
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_431eu")
+
+[node name="Label" type="Label" parent="." unique_id=1896451126]
+offset_left = -60.0
+offset_top = -14.0
+offset_right = 60.0
+offset_bottom = 14.0
+text = "ENG"
+horizontal_alignment = 1

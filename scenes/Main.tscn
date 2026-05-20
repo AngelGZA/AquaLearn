@@ -1,0 +1,690 @@
+[gd_scene format=3 uid="uid://bb6n0c2ofxxnx"]
+
+[ext_resource type="Script" uid="uid://bvguapltukqdi" path="res://scripts/Main.gd" id="1"]
+[ext_resource type="Script" uid="uid://c7quq0jnsisco" path="res://scripts/Spawner.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://davnsw37wtcr3" path="res://assets/sprites/Fondo_Limpio.png" id="2_c01mt"]
+[ext_resource type="Script" uid="uid://hum23wbksaa" path="res://scripts/HUD.gd" id="3"]
+[ext_resource type="Script" uid="uid://cwvdo67w2ch3e" path="res://scripts/QuestionPanel.gd" id="4"]
+[ext_resource type="Script" uid="uid://cyxnkog04qta4" path="res://scripts/QuestionManager.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://ce7tcf1ekh085" path="res://assets/ui/Continuarbtn.png" id="7_jlsqs"]
+[ext_resource type="Texture2D" uid="uid://cs2vwat68wr8" path="res://assets/ui/Pausabtn.png" id="7_nxtc6"]
+[ext_resource type="Texture2D" uid="uid://dt27p6je4073u" path="res://assets/ui/Sabiasque.png" id="7_q8u5g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(160, 300)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hud_shell"]
+bg_color = Color(0.003921569, 0.14901961, 0.1882353, 0.62)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.9647059, 0.8509804, 0.4509804, 0.28)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+corner_detail = 20
+shadow_color = Color(0, 0, 0, 0.24)
+shadow_size = 12
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hud_panel"]
+bg_color = Color(0.94509804, 0.78039217, 0.24705882, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.57254905, 0.35686275, 0.047058824, 0.95)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+corner_detail = 18
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hud_card"]
+bg_color = Color(0.03137255, 0.27058825, 0.34117648, 0.52)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.96862745, 0.85882354, 0.4745098, 0.16)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pollution_bg"]
+bg_color = Color(0.043137256, 0.15686275, 0.19607843, 0.78)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.08)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pollution_fill"]
+bg_color = Color(0.2627451, 0.8392157, 0.6, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_question_panel"]
+bg_color = Color(1, 0.9647059, 0.88235295, 0.95)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.32156864, 0.21568628, 0.14117648, 0.65)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+corner_detail = 20
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 18
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c01mt"]
+bg_color = Color(0.34157175, 0.6582512, 0.68653166, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_option_focus"]
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 0.75)
+corner_radius_top_left = 44
+corner_radius_top_right = 44
+corner_radius_bottom_right = 44
+corner_radius_bottom_left = 44
+corner_detail = 20
+shadow_color = Color(0, 0, 0, 0.2)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nxtc6"]
+bg_color = Color(0.4444347, 0.6673935, 0.41886485, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jlsqs"]
+bg_color = Color(0.89229107, 0.5622988, 0.30916798, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q8u5g"]
+bg_color = Color(0.7355232, 0.4583966, 0.90298194, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+corner_detail = 20
+
+[node name="Main" type="Node2D" unique_id=538793430]
+script = ExtResource("1")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1670337225]
+z_index = -10
+z_as_relative = false
+scale = Vector2(0.9, 0.7)
+texture = ExtResource("2_c01mt")
+centered = false
+
+[node name="Entities" type="Node2D" parent="." unique_id=1126126749]
+
+[node name="Spawner" type="Node" parent="." unique_id=1658619539]
+script = ExtResource("2")
+entities_path = NodePath("../Entities")
+
+[node name="SpawnTimer" type="Timer" parent="Spawner" unique_id=840546093]
+wait_time = 0.9
+autostart = true
+
+[node name="CaptureZone" type="Area2D" parent="." unique_id=524027639]
+position = Vector2(640, 320)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CaptureZone" unique_id=333662081]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="ColorRect" type="ColorRect" parent="CaptureZone" unique_id=187573559]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -200.0
+offset_right = 8.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.003921569, 0, 0.09803922)
+
+[node name="QuestionManager" type="Node" parent="." unique_id=382811313]
+script = ExtResource("5")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1752017795]
+
+[node name="HUD" type="Control" parent="UI" unique_id=102497772]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3")
+
+[node name="HudPanel" type="Panel" parent="UI/HUD" unique_id=730079634]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 18.0
+offset_top = 10.0
+offset_right = -148.0
+offset_bottom = 112.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_shell")
+
+[node name="HudMargin" type="MarginContainer" parent="UI/HUD/HudPanel" unique_id=1662761609]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = 12.0
+offset_right = -14.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HudVBox" type="HBoxContainer" parent="UI/HUD/HudPanel/HudMargin" unique_id=633831069]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="Header" type="Panel" parent="UI/HUD/HudPanel/HudMargin/HudVBox" unique_id=414092356]
+custom_minimum_size = Vector2(184, 68)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_panel")
+
+[node name="HeaderLabel" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/Header" unique_id=1923003741]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_right = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.27450982, 0.16078432, 0.039215688, 1)
+theme_override_colors/font_shadow_color = Color(1, 0.95686275, 0.78039217, 0.35)
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 26
+text = "Bitácora"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerCard" type="Panel" parent="UI/HUD/HudPanel/HudMargin/HudVBox" unique_id=234645635]
+custom_minimum_size = Vector2(150, 68)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_card")
+
+[node name="PlayerMargin" type="MarginContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PlayerCard" unique_id=2076445830]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 8.0
+offset_right = -10.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlayerVBox" type="VBoxContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PlayerCard/PlayerMargin" unique_id=817628215]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="PlayerTitle" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PlayerCard/PlayerMargin/PlayerVBox" unique_id=1708851948]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.87058824, 0.4862745, 1)
+theme_override_font_sizes/font_size = 11
+text = "JUGADOR"
+horizontal_alignment = 1
+
+[node name="PlayerName" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PlayerCard/PlayerMargin/PlayerVBox" unique_id=284064694]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9607843, 0.9882353, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.35)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 21
+text = "Aqua"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ScoreCard" type="Panel" parent="UI/HUD/HudPanel/HudMargin/HudVBox" unique_id=861636692]
+custom_minimum_size = Vector2(128, 68)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_card")
+
+[node name="ScoreMargin" type="MarginContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/ScoreCard" unique_id=454308835]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -10.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScoreVBox" type="VBoxContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/ScoreCard/ScoreMargin" unique_id=941357460]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="ScoreTitle" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/ScoreCard/ScoreMargin/ScoreVBox" unique_id=1957833972]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.87058824, 0.4862745, 1)
+theme_override_font_sizes/font_size = 11
+text = "PUNTAJE"
+horizontal_alignment = 1
+
+[node name="Score" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/ScoreCard/ScoreMargin/ScoreVBox" unique_id=1426150098]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9764706, 0.8156863, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.35)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 25
+text = "0000"
+horizontal_alignment = 1
+
+[node name="PollutionCard" type="Panel" parent="UI/HUD/HudPanel/HudMargin/HudVBox" unique_id=953732604]
+custom_minimum_size = Vector2(210, 68)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_card")
+
+[node name="PollutionMargin" type="MarginContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PollutionCard" unique_id=87863151]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -10.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PollutionVBox" type="VBoxContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PollutionCard/PollutionMargin" unique_id=828147346]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="PollutionTitle" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PollutionCard/PollutionMargin/PollutionVBox" unique_id=660021419]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.87058824, 0.4862745, 1)
+theme_override_font_sizes/font_size = 11
+text = "CONTAMINACIÓN"
+horizontal_alignment = 1
+
+[node name="Pollution" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PollutionCard/PollutionMargin/PollutionVBox" unique_id=1222513893]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9607843, 0.9882353, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.35)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 21
+text = "50%"
+horizontal_alignment = 1
+
+[node name="PollutionBar" type="ProgressBar" parent="UI/HUD/HudPanel/HudMargin/HudVBox/PollutionCard/PollutionMargin/PollutionVBox" unique_id=663170589]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_pollution_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_pollution_fill")
+show_percentage = false
+
+[node name="TimeCard" type="Panel" parent="UI/HUD/HudPanel/HudMargin/HudVBox" unique_id=1323488553]
+custom_minimum_size = Vector2(128, 68)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_card")
+
+[node name="TimeMargin" type="MarginContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TimeCard" unique_id=1272227591]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -10.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TimeVBox" type="VBoxContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TimeCard/TimeMargin" unique_id=1983451171]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="TimeTitle" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TimeCard/TimeMargin/TimeVBox" unique_id=668500758]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.87058824, 0.4862745, 1)
+theme_override_font_sizes/font_size = 11
+text = "TIEMPO"
+horizontal_alignment = 1
+
+[node name="Time" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TimeCard/TimeMargin/TimeVBox" unique_id=310710903]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8156863, 0.96862745, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.35)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 23
+text = "03:00"
+horizontal_alignment = 1
+
+[node name="MultCard" type="Panel" parent="UI/HUD/HudPanel/HudMargin/HudVBox" unique_id=128482220]
+custom_minimum_size = Vector2(156, 68)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_card")
+
+[node name="MultMargin" type="MarginContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/MultCard" unique_id=230562205]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -10.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MultVBox" type="VBoxContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/MultCard/MultMargin" unique_id=880091682]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="MultTitle" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/MultCard/MultMargin/MultVBox" unique_id=681620578]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.87058824, 0.4862745, 1)
+theme_override_font_sizes/font_size = 11
+text = "BONO x2"
+horizontal_alignment = 1
+
+[node name="Mult" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/MultCard/MultMargin/MultVBox" unique_id=2096016713]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9607843, 0.9882353, 1, 0.86)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.35)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 16
+text = "EN ESPERA"
+horizontal_alignment = 1
+
+[node name="TrashCard" type="Panel" parent="UI/HUD/HudPanel/HudMargin/HudVBox" unique_id=2027437522]
+layout_mode = 2
+
+[node name="TrashMargin" type="MarginContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TrashCard" unique_id=810465157]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TrashVBox" type="VBoxContainer" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TrashCard/TrashMargin" unique_id=885220243]
+layout_mode = 2
+
+[node name="TrashTitle" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TrashCard/TrashMargin/TrashVBox" unique_id=644936849]
+layout_mode = 2
+
+[node name="Trash" type="Label" parent="UI/HUD/HudPanel/HudMargin/HudVBox/TrashCard/TrashMargin/TrashVBox" unique_id=1743369486]
+layout_mode = 2
+
+[node name="QuestionPanel" type="Control" parent="UI" unique_id=1924729804]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4")
+
+[node name="Dim" type="ColorRect" parent="UI/QuestionPanel" unique_id=473221218]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="Panel" type="Panel" parent="UI/QuestionPanel" unique_id=406386584]
+layout_mode = 0
+anchor_left = 0.12
+anchor_top = 0.15
+anchor_right = 0.88
+anchor_bottom = 0.85
+theme_override_styles/panel = SubResource("StyleBoxFlat_question_panel")
+
+[node name="Margin" type="MarginContainer" parent="UI/QuestionPanel/Panel" unique_id=1737139986]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_top = 18.0
+offset_right = -18.0
+offset_bottom = -18.0
+
+[node name="VBox" type="VBoxContainer" parent="UI/QuestionPanel/Panel/Margin" unique_id=706191278]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Subject" type="Label" parent="UI/QuestionPanel/Panel/Margin/VBox" unique_id=1872049341]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.24705882, 0.16862746, 0.10980392, 1)
+theme_override_font_sizes/font_size = 26
+text = "Materia"
+horizontal_alignment = 1
+
+[node name="Prompt" type="Label" parent="UI/QuestionPanel/Panel/Margin/VBox" unique_id=1962314180]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12156863, 0.12156863, 0.12156863, 1)
+theme_override_font_sizes/font_size = 32
+text = "Pregunta..."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="TimerBar" type="ProgressBar" parent="UI/QuestionPanel/Panel/Margin/VBox" unique_id=1742318598]
+layout_mode = 2
+show_percentage = false
+
+[node name="Options" type="GridContainer" parent="UI/QuestionPanel/Panel/Margin/VBox" unique_id=1707258650]
+layout_mode = 2
+columns = 2
+
+[node name="Opt0" type="Button" parent="UI/QuestionPanel/Panel/Margin/VBox/Options" unique_id=1887591877]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_c01mt")
+theme_override_styles/focus = SubResource("StyleBoxFlat_option_focus")
+text = "A) ..."
+
+[node name="Opt1" type="Button" parent="UI/QuestionPanel/Panel/Margin/VBox/Options" unique_id=2127919843]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_nxtc6")
+theme_override_styles/focus = SubResource("StyleBoxFlat_option_focus")
+text = "B) ..."
+
+[node name="Opt2" type="Button" parent="UI/QuestionPanel/Panel/Margin/VBox/Options" unique_id=1608922253]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_jlsqs")
+theme_override_styles/focus = SubResource("StyleBoxFlat_option_focus")
+text = "C) ..."
+
+[node name="Opt3" type="Button" parent="UI/QuestionPanel/Panel/Margin/VBox/Options" unique_id=64952]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_q8u5g")
+theme_override_styles/focus = SubResource("StyleBoxFlat_option_focus")
+text = "D) ..."
+
+[node name="FactPanel" type="TextureRect" parent="UI/QuestionPanel/Panel" unique_id=2006889765]
+process_mode = 3
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("7_q8u5g")
+
+[node name="FactMargin" type="MarginContainer" parent="UI/QuestionPanel/Panel/FactPanel" unique_id=516530570]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.11
+anchor_top = 0.22
+anchor_right = 0.89
+anchor_bottom = 0.78
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FactLabel" type="Label" parent="UI/QuestionPanel/Panel/FactPanel/FactMargin" unique_id=1397612906]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.23921569, 0.16078432, 0.101960786, 1)
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ContinueButton" type="TextureButton" parent="UI/QuestionPanel/Panel/FactPanel" unique_id=1320501435]
+process_mode = 3
+z_index = 2
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -64.0
+offset_top = -118.0
+offset_right = 64.0
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("7_jlsqs")
+texture_pressed = ExtResource("7_jlsqs")
+
+[node name="EndPanel" type="Control" parent="UI" unique_id=408689221]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="UI/EndPanel" unique_id=2072619054]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.65)
+
+[node name="Margin" type="MarginContainer" parent="UI/EndPanel" unique_id=1192354905]
+layout_mode = 0
+anchor_left = 0.3
+anchor_top = 0.25
+anchor_right = 0.7
+anchor_bottom = 0.75
+
+[node name="VBox" type="VBoxContainer" parent="UI/EndPanel/Margin" unique_id=53811828]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Final" type="Label" parent="UI/EndPanel/Margin/VBox" unique_id=1616096343]
+layout_mode = 2
+text = "FIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="PausaBtn" type="TextureButton" parent="UI" unique_id=250589979]
+process_mode = 3
+z_index = 999
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -130.0
+offset_right = -2.0
+offset_bottom = 80.0
+grow_horizontal = 0
+texture_normal = ExtResource("7_nxtc6")
+texture_pressed = ExtResource("7_nxtc6")
+
+[connection signal="pressed" from="UI/QuestionPanel/Panel/FactPanel/ContinueButton" to="." method="_on_continue_button_pressed"]
+[connection signal="pressed" from="UI/PausaBtn" to="." method="_on_pausa_btn_pressed"]

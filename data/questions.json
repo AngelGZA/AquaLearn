@@ -1,0 +1,1281 @@
+{
+  "version": "1.0",
+  "subjects": [
+    {
+      "id": "ENG",
+      "name": "Inglés",
+      "color": "blue",
+      "questions": [
+        {
+          "id": "ENG-001",
+          "difficulty": 1,
+          "prompt": "Choose the correct translation: 'apple'",
+          "choices": [
+            "manzana",
+            "naranja",
+            "pera",
+            "uva"
+          ],
+          "answer_index": 0,
+          "explanation": "Apple = manzana."
+        },
+        {
+          "id": "ENG-002",
+          "difficulty": 1,
+          "prompt": "Choose the correct translation: 'house'",
+          "choices": [
+            "casa",
+            "perro",
+            "escuela",
+            "mesa"
+          ],
+          "answer_index": 0,
+          "explanation": "House = casa."
+        },
+        {
+          "id": "ENG-003",
+          "difficulty": 2,
+          "prompt": "Select the correct form: 'She ____ to school every day.'",
+          "choices": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
+          "answer_index": 1,
+          "explanation": "Third person singular uses 'goes'."
+        },
+        {
+          "id": "ENG-004",
+          "difficulty": 2,
+          "prompt": "Which sentence is correct?",
+          "choices": [
+            "He don't like coffee.",
+            "He doesn't like coffee.",
+            "He doesn't likes coffee.",
+            "He not like coffee."
+          ],
+          "answer_index": 1,
+          "explanation": "He/She/It uses doesn't + base verb."
+        },
+        {
+          "id": "ENG-005",
+          "difficulty": 3,
+          "prompt": "Choose the correct word: 'I have lived here ____ 2019.'",
+          "choices": [
+            "for",
+            "since",
+            "by",
+            "from"
+          ],
+          "answer_index": 1,
+          "explanation": "Since + starting point."
+        },
+        {
+          "id": "ENG-006",
+          "difficulty": 3,
+          "prompt": "Pick the synonym of 'quick'.",
+          "choices": [
+            "slow",
+            "fast",
+            "heavy",
+            "late"
+          ],
+          "answer_index": 1,
+          "explanation": "Quick = fast."
+        },
+        {
+          "id": "ENG-007",
+          "difficulty": 4,
+          "prompt": "Choose the best option: 'If I ____ you, I would study more.'",
+          "choices": [
+            "am",
+            "was",
+            "were",
+            "be"
+          ],
+          "answer_index": 2,
+          "explanation": "Second conditional uses 'were'."
+        },
+        {
+          "id": "ENG-008",
+          "difficulty": 4,
+          "prompt": "Reported speech: She said, 'I am tired.'",
+          "choices": [
+            "She said she is tired.",
+            "She said she was tired.",
+            "She says she was tired.",
+            "She said I was tired."
+          ],
+          "answer_index": 1,
+          "explanation": "Present -> past in reported speech."
+        },
+        {
+          "id": "ENG-009",
+          "difficulty": 1,
+          "prompt": "Choose the correct translation: 'water'",
+          "choices": [
+            "agua",
+            "fuego",
+            "tierra",
+            "aire"
+          ],
+          "answer_index": 0,
+          "explanation": "Water = agua."
+        },
+        {
+          "id": "ENG-010",
+          "difficulty": 1,
+          "prompt": "Choose the correct translation: 'book'",
+          "choices": [
+            "libro",
+            "silla",
+            "puerta",
+            "zapato"
+          ],
+          "answer_index": 0,
+          "explanation": "Book = libro."
+        },
+        {
+          "id": "ENG-011",
+          "difficulty": 1,
+          "prompt": "Choose the correct translation: 'cat'",
+          "choices": [
+            "gato",
+            "perro",
+            "pez",
+            "ave"
+          ],
+          "answer_index": 0,
+          "explanation": "Cat = gato."
+        },
+        {
+          "id": "ENG-012",
+          "difficulty": 1,
+          "prompt": "Choose the correct translation: 'green'",
+          "choices": [
+            "verde",
+            "azul",
+            "rojo",
+            "amarillo"
+          ],
+          "answer_index": 0,
+          "explanation": "Green = verde."
+        },
+        {
+          "id": "ENG-013",
+          "difficulty": 2,
+          "prompt": "Complete: 'They ____ soccer on Saturdays.'",
+          "choices": [
+            "plays",
+            "play",
+            "playing",
+            "played"
+          ],
+          "answer_index": 1,
+          "explanation": "They uses the base verb: play."
+        },
+        {
+          "id": "ENG-014",
+          "difficulty": 2,
+          "prompt": "Choose the plural of 'child'.",
+          "choices": [
+            "childs",
+            "children",
+            "childes",
+            "childrens"
+          ],
+          "answer_index": 1,
+          "explanation": "The irregular plural of child is children."
+        },
+        {
+          "id": "ENG-015",
+          "difficulty": 2,
+          "prompt": "Choose the correct article: 'I saw ____ elephant.'",
+          "choices": [
+            "a",
+            "an",
+            "thee",
+            "none"
+          ],
+          "answer_index": 1,
+          "explanation": "Use an before a vowel sound."
+        },
+        {
+          "id": "ENG-016",
+          "difficulty": 2,
+          "prompt": "Complete: 'My sister ____ breakfast every morning.'",
+          "choices": [
+            "eat",
+            "eats",
+            "eating",
+            "ate"
+          ],
+          "answer_index": 1,
+          "explanation": "Third person singular uses eats."
+        },
+        {
+          "id": "ENG-017",
+          "difficulty": 3,
+          "prompt": "Choose the correct past tense: 'We ____ to the museum yesterday.'",
+          "choices": [
+            "go",
+            "goes",
+            "went",
+            "gone"
+          ],
+          "answer_index": 2,
+          "explanation": "The past tense of go is went."
+        },
+        {
+          "id": "ENG-018",
+          "difficulty": 3,
+          "prompt": "Pick the antonym of 'difficult'.",
+          "choices": [
+            "hard",
+            "easy",
+            "heavy",
+            "strong"
+          ],
+          "answer_index": 1,
+          "explanation": "Difficult means hard; the opposite is easy."
+        },
+        {
+          "id": "ENG-019",
+          "difficulty": 3,
+          "prompt": "Complete: 'There ____ many fish in the sea.'",
+          "choices": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "answer_index": 1,
+          "explanation": "Use are with plural nouns."
+        },
+        {
+          "id": "ENG-020",
+          "difficulty": 3,
+          "prompt": "Choose the correct option: 'I am interested ____ science.'",
+          "choices": [
+            "on",
+            "at",
+            "in",
+            "for"
+          ],
+          "answer_index": 2,
+          "explanation": "The expression is interested in."
+        },
+        {
+          "id": "ENG-021",
+          "difficulty": 4,
+          "prompt": "Choose the passive voice: 'People recycle plastic.'",
+          "choices": [
+            "Plastic recycles people.",
+            "Plastic is recycled by people.",
+            "People are recycled by plastic.",
+            "Plastic recycled people."
+          ],
+          "answer_index": 1,
+          "explanation": "Passive voice: object + is/are + past participle."
+        },
+        {
+          "id": "ENG-022",
+          "difficulty": 4,
+          "prompt": "Complete: 'By next year, she ____ English for five years.'",
+          "choices": [
+            "studies",
+            "studied",
+            "will have studied",
+            "has study"
+          ],
+          "answer_index": 2,
+          "explanation": "Future perfect: will have + past participle."
+        },
+        {
+          "id": "ENG-023",
+          "difficulty": 4,
+          "prompt": "Choose the correct sentence.",
+          "choices": [
+            "Neither answer are correct.",
+            "Neither answer is correct.",
+            "Neither answers is correct.",
+            "Neither answer be correct."
+          ],
+          "answer_index": 1,
+          "explanation": "Neither is singular here, so use is."
+        },
+        {
+          "id": "ENG-024",
+          "difficulty": 4,
+          "prompt": "Choose the best connector: 'I was tired; ____, I finished my homework.'",
+          "choices": [
+            "however",
+            "because",
+            "so that",
+            "unless"
+          ],
+          "answer_index": 0,
+          "explanation": "However shows contrast."
+        }
+      ]
+    },
+    {
+      "id": "MATH",
+      "name": "Matemáticas",
+      "color": "red",
+      "questions": [
+        {
+          "id": "MATH-001",
+          "difficulty": 1,
+          "prompt": "¿Cuánto es 7 × 6?",
+          "choices": [
+            "36",
+            "42",
+            "46",
+            "48"
+          ],
+          "answer_index": 1,
+          "explanation": "7×6 = 42."
+        },
+        {
+          "id": "MATH-002",
+          "difficulty": 1,
+          "prompt": "¿Cuánto es 15 + 27?",
+          "choices": [
+            "32",
+            "42",
+            "52",
+            "62"
+          ],
+          "answer_index": 1,
+          "explanation": "15+27=42."
+        },
+        {
+          "id": "MATH-003",
+          "difficulty": 2,
+          "prompt": "¿Cuál es el 25% de 200?",
+          "choices": [
+            "25",
+            "50",
+            "75",
+            "100"
+          ],
+          "answer_index": 1,
+          "explanation": "0.25×200=50."
+        },
+        {
+          "id": "MATH-004",
+          "difficulty": 2,
+          "prompt": "Resuelve: 3x = 24. ¿x=?",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer_index": 2,
+          "explanation": "x = 8."
+        },
+        {
+          "id": "MATH-005",
+          "difficulty": 3,
+          "prompt": "Si f(x)=2x+3, ¿cuánto vale f(4)?",
+          "choices": [
+            "8",
+            "10",
+            "11",
+            "14"
+          ],
+          "answer_index": 2,
+          "explanation": "2(4)+3=11."
+        },
+        {
+          "id": "MATH-006",
+          "difficulty": 3,
+          "prompt": "Base 10, altura 6 (triángulo). ¿Área?",
+          "choices": [
+            "16",
+            "30",
+            "60",
+            "120"
+          ],
+          "answer_index": 1,
+          "explanation": "(10×6)/2=30."
+        },
+        {
+          "id": "MATH-007",
+          "difficulty": 4,
+          "prompt": "Resuelve: x^2 - 5x + 6 = 0",
+          "choices": [
+            "x=1 o x=6",
+            "x=2 o x=3",
+            "x=-2 o x=-3",
+            "x=0 o x=6"
+          ],
+          "answer_index": 1,
+          "explanation": "(x-2)(x-3)=0."
+        },
+        {
+          "id": "MATH-008",
+          "difficulty": 4,
+          "prompt": "Si log10(1000)= ?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "10"
+          ],
+          "answer_index": 2,
+          "explanation": "log10(1000)=3."
+        },
+        {
+          "id": "MATH-009",
+          "difficulty": 1,
+          "prompt": "¿Cuánto es 8 + 7?",
+          "choices": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "answer_index": 2,
+          "explanation": "8 + 7 = 15."
+        },
+        {
+          "id": "MATH-010",
+          "difficulty": 1,
+          "prompt": "¿Cuánto es 20 - 6?",
+          "choices": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "answer_index": 2,
+          "explanation": "20 - 6 = 14."
+        },
+        {
+          "id": "MATH-011",
+          "difficulty": 1,
+          "prompt": "¿Qué número sigue? 2, 4, 6, 8, ...",
+          "choices": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "answer_index": 1,
+          "explanation": "La secuencia aumenta de 2 en 2."
+        },
+        {
+          "id": "MATH-012",
+          "difficulty": 1,
+          "prompt": "¿Cuántos lados tiene un triángulo?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer_index": 1,
+          "explanation": "Un triángulo tiene tres lados."
+        },
+        {
+          "id": "MATH-013",
+          "difficulty": 2,
+          "prompt": "¿Cuánto es 6 × 7?",
+          "choices": [
+            "36",
+            "40",
+            "42",
+            "48"
+          ],
+          "answer_index": 2,
+          "explanation": "6 × 7 = 42."
+        },
+        {
+          "id": "MATH-014",
+          "difficulty": 2,
+          "prompt": "¿Cuál es la mitad de 90?",
+          "choices": [
+            "35",
+            "40",
+            "45",
+            "50"
+          ],
+          "answer_index": 2,
+          "explanation": "90 ÷ 2 = 45."
+        },
+        {
+          "id": "MATH-015",
+          "difficulty": 2,
+          "prompt": "¿Qué fracción equivale a 1/2?",
+          "choices": [
+            "2/4",
+            "1/3",
+            "3/5",
+            "2/3"
+          ],
+          "answer_index": 0,
+          "explanation": "2/4 se simplifica a 1/2."
+        },
+        {
+          "id": "MATH-016",
+          "difficulty": 2,
+          "prompt": "Si x + 5 = 12, ¿cuánto vale x?",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer_index": 2,
+          "explanation": "x = 12 - 5 = 7."
+        },
+        {
+          "id": "MATH-017",
+          "difficulty": 3,
+          "prompt": "¿Cuál es el área de un rectángulo de 6 por 4?",
+          "choices": [
+            "10",
+            "20",
+            "24",
+            "28"
+          ],
+          "answer_index": 2,
+          "explanation": "Área = base × altura = 6 × 4 = 24."
+        },
+        {
+          "id": "MATH-018",
+          "difficulty": 3,
+          "prompt": "¿Qué número sigue? 3, 6, 12, 24, ...",
+          "choices": [
+            "30",
+            "36",
+            "42",
+            "48"
+          ],
+          "answer_index": 3,
+          "explanation": "La secuencia se multiplica por 2."
+        },
+        {
+          "id": "MATH-019",
+          "difficulty": 3,
+          "prompt": "¿Cuánto es 25% de 80?",
+          "choices": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "answer_index": 2,
+          "explanation": "25% es una cuarta parte; 80 ÷ 4 = 20."
+        },
+        {
+          "id": "MATH-020",
+          "difficulty": 3,
+          "prompt": "¿Cuál es el perímetro de un cuadrado de lado 9?",
+          "choices": [
+            "18",
+            "27",
+            "36",
+            "81"
+          ],
+          "answer_index": 2,
+          "explanation": "Perímetro = 4 × 9 = 36."
+        },
+        {
+          "id": "MATH-021",
+          "difficulty": 4,
+          "prompt": "Resuelve: 3x - 4 = 17",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer_index": 2,
+          "explanation": "3x = 21, entonces x = 7."
+        },
+        {
+          "id": "MATH-022",
+          "difficulty": 4,
+          "prompt": "¿Cuál es la raíz cuadrada de 144?",
+          "choices": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "answer_index": 2,
+          "explanation": "12 × 12 = 144."
+        },
+        {
+          "id": "MATH-023",
+          "difficulty": 4,
+          "prompt": "Si un ángulo recto mide 90°, ¿cuánto suman dos ángulos rectos?",
+          "choices": [
+            "90°",
+            "120°",
+            "180°",
+            "270°"
+          ],
+          "answer_index": 2,
+          "explanation": "90° + 90° = 180°."
+        },
+        {
+          "id": "MATH-024",
+          "difficulty": 4,
+          "prompt": "¿Qué número falta? 5, 10, 20, 40, ...",
+          "choices": [
+            "45",
+            "60",
+            "80",
+            "100"
+          ],
+          "answer_index": 2,
+          "explanation": "Cada término se duplica."
+        }
+      ]
+    },
+    {
+      "id": "SCI",
+      "name": "Ciencias",
+      "color": "green",
+      "questions": [
+        {
+          "id": "SCI-001",
+          "difficulty": 1,
+          "prompt": "¿Qué órgano bombea la sangre?",
+          "choices": [
+            "Pulmón",
+            "Cerebro",
+            "Corazón",
+            "Hígado"
+          ],
+          "answer_index": 2,
+          "explanation": "El corazón bombea la sangre."
+        },
+        {
+          "id": "SCI-002",
+          "difficulty": 1,
+          "prompt": "Estado del agua a 0°C (presión normal):",
+          "choices": [
+            "Sólido",
+            "Líquido",
+            "Gas",
+            "Plasma"
+          ],
+          "answer_index": 0,
+          "explanation": "Se congela: sólido."
+        },
+        {
+          "id": "SCI-003",
+          "difficulty": 2,
+          "prompt": "¿Qué gas es más abundante en el aire?",
+          "choices": [
+            "Oxígeno",
+            "Nitrógeno",
+            "CO2",
+            "Hidrógeno"
+          ],
+          "answer_index": 1,
+          "explanation": "~78% nitrógeno."
+        },
+        {
+          "id": "SCI-004",
+          "difficulty": 2,
+          "prompt": "¿Qué partícula tiene carga negativa?",
+          "choices": [
+            "Protón",
+            "Neutrón",
+            "Electrón",
+            "Núcleo"
+          ],
+          "answer_index": 2,
+          "explanation": "Electrón."
+        },
+        {
+          "id": "SCI-005",
+          "difficulty": 3,
+          "prompt": "Fórmula química de la sal de mesa:",
+          "choices": [
+            "NaCl",
+            "H2O",
+            "CO2",
+            "NaOH"
+          ],
+          "answer_index": 0,
+          "explanation": "Cloruro de sodio."
+        },
+        {
+          "id": "SCI-006",
+          "difficulty": 3,
+          "prompt": "Energía de un objeto en movimiento:",
+          "choices": [
+            "Potencial",
+            "Cinética",
+            "Térmica",
+            "Química"
+          ],
+          "answer_index": 1,
+          "explanation": "Cinética."
+        },
+        {
+          "id": "SCI-007",
+          "difficulty": 4,
+          "prompt": "Ley de Lavoisier: en una reacción se conserva la:",
+          "choices": [
+            "Temperatura",
+            "Masa",
+            "Volumen",
+            "Color"
+          ],
+          "answer_index": 1,
+          "explanation": "Conservación de la masa."
+        },
+        {
+          "id": "SCI-008",
+          "difficulty": 1,
+          "prompt": "¿Qué necesitan las plantas para hacer fotosíntesis?",
+          "choices": [
+            "Luz solar",
+            "Plástico",
+            "Arena seca",
+            "Aceite"
+          ],
+          "answer_index": 0,
+          "explanation": "La fotosíntesis usa luz solar, agua y dióxido de carbono."
+        },
+        {
+          "id": "SCI-009",
+          "difficulty": 1,
+          "prompt": "¿Cuál es el estado del agua cuando se congela?",
+          "choices": [
+            "Gas",
+            "Líquido",
+            "Sólido",
+            "Plasma"
+          ],
+          "answer_index": 2,
+          "explanation": "El hielo es agua en estado sólido."
+        },
+        {
+          "id": "SCI-010",
+          "difficulty": 1,
+          "prompt": "¿Qué órgano usamos principalmente para respirar?",
+          "choices": [
+            "Pulmones",
+            "Estómago",
+            "Hígado",
+            "Riñones"
+          ],
+          "answer_index": 0,
+          "explanation": "Los pulmones permiten el intercambio de gases."
+        },
+        {
+          "id": "SCI-011",
+          "difficulty": 1,
+          "prompt": "¿Cuál de estos animales es un mamífero marino?",
+          "choices": [
+            "Delfín",
+            "Tiburón",
+            "Pulpo",
+            "Medusa"
+          ],
+          "answer_index": 0,
+          "explanation": "El delfín es un mamífero."
+        },
+        {
+          "id": "SCI-012",
+          "difficulty": 2,
+          "prompt": "¿Qué planeta es conocido como el planeta rojo?",
+          "choices": [
+            "Venus",
+            "Marte",
+            "Júpiter",
+            "Saturno"
+          ],
+          "answer_index": 1,
+          "explanation": "Marte se conoce como el planeta rojo."
+        },
+        {
+          "id": "SCI-013",
+          "difficulty": 2,
+          "prompt": "¿Qué tipo de energía produce el viento?",
+          "choices": [
+            "Eólica",
+            "Solar",
+            "Química",
+            "Nuclear"
+          ],
+          "answer_index": 0,
+          "explanation": "La energía del viento se llama eólica."
+        },
+        {
+          "id": "SCI-014",
+          "difficulty": 2,
+          "prompt": "¿Qué sucede cuando el agua líquida se convierte en vapor?",
+          "choices": [
+            "Condensación",
+            "Evaporación",
+            "Congelación",
+            "Fusión"
+          ],
+          "answer_index": 1,
+          "explanation": "El paso de líquido a gas se llama evaporación."
+        },
+        {
+          "id": "SCI-015",
+          "difficulty": 2,
+          "prompt": "¿Cuál es una forma de reducir la contaminación?",
+          "choices": [
+            "Reutilizar botellas",
+            "Tirar basura al río",
+            "Quemar plástico",
+            "Usar más desechables"
+          ],
+          "answer_index": 0,
+          "explanation": "Reutilizar reduce la cantidad de residuos."
+        },
+        {
+          "id": "SCI-016",
+          "difficulty": 3,
+          "prompt": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+          "choices": [
+            "Oxígeno",
+            "Dióxido de carbono",
+            "Nitrógeno",
+            "Helio"
+          ],
+          "answer_index": 1,
+          "explanation": "Las plantas absorben dióxido de carbono."
+        },
+        {
+          "id": "SCI-017",
+          "difficulty": 3,
+          "prompt": "¿Qué fuerza atrae los objetos hacia la Tierra?",
+          "choices": [
+            "Fricción",
+            "Gravedad",
+            "Magnetismo",
+            "Electricidad"
+          ],
+          "answer_index": 1,
+          "explanation": "La gravedad atrae los objetos hacia la Tierra."
+        },
+        {
+          "id": "SCI-018",
+          "difficulty": 3,
+          "prompt": "¿Qué son los microplásticos?",
+          "choices": [
+            "Plásticos muy pequeños",
+            "Rocas del mar",
+            "Algas verdes",
+            "Sales minerales"
+          ],
+          "answer_index": 0,
+          "explanation": "Son fragmentos diminutos de plástico."
+        },
+        {
+          "id": "SCI-019",
+          "difficulty": 3,
+          "prompt": "¿Qué ecosistema protege costas y sirve de refugio para crías de peces?",
+          "choices": [
+            "Manglar",
+            "Desierto",
+            "Tundra",
+            "Volcán"
+          ],
+          "answer_index": 0,
+          "explanation": "Los manglares protegen costas y sirven como viveros naturales."
+        },
+        {
+          "id": "SCI-020",
+          "difficulty": 4,
+          "prompt": "¿Qué proceso convierte vapor de agua en gotas líquidas?",
+          "choices": [
+            "Evaporación",
+            "Condensación",
+            "Sublimación",
+            "Combustión"
+          ],
+          "answer_index": 1,
+          "explanation": "La condensación forma gotas a partir de vapor."
+        },
+        {
+          "id": "SCI-021",
+          "difficulty": 4,
+          "prompt": "¿Cuál es la base de muchas cadenas alimenticias marinas?",
+          "choices": [
+            "Plancton",
+            "Arena",
+            "Vidrio",
+            "Petróleo"
+          ],
+          "answer_index": 0,
+          "explanation": "El plancton alimenta a muchas especies marinas."
+        },
+        {
+          "id": "SCI-022",
+          "difficulty": 4,
+          "prompt": "¿Por qué los arrecifes de coral son importantes?",
+          "choices": [
+            "Son hábitat de muchas especies",
+            "Aumentan la basura",
+            "Eliminan todo el oxígeno",
+            "Solo decoran el mar"
+          ],
+          "answer_index": 0,
+          "explanation": "Los arrecifes albergan gran biodiversidad."
+        },
+        {
+          "id": "SCI-023",
+          "difficulty": 4,
+          "prompt": "¿Qué práctica ayuda más a evitar residuos de un solo uso?",
+          "choices": [
+            "Usar termo reutilizable",
+            "Comprar más popotes",
+            "Tirar latas mezcladas",
+            "Usar bolsas nuevas cada vez"
+          ],
+          "answer_index": 0,
+          "explanation": "Los objetos reutilizables reducen desechos."
+        },
+        {
+          "id": "SCI-024",
+          "difficulty": 4,
+          "prompt": "¿Qué efecto tienen las redes fantasma en el océano?",
+          "choices": [
+            "Siguen atrapando animales",
+            "Crean oxígeno",
+            "Limpian el agua",
+            "Desaparecen al instante"
+          ],
+          "answer_index": 0,
+          "explanation": "Las redes abandonadas pueden atrapar animales durante mucho tiempo."
+        }
+      ]
+    },
+    {
+      "id": "HIST",
+      "name": "Historia",
+      "color": "purple",
+      "questions": [
+        {
+          "id": "HIST-001",
+          "difficulty": 1,
+          "prompt": "¿En qué continente está México?",
+          "choices": [
+            "Europa",
+            "América",
+            "Asia",
+            "África"
+          ],
+          "answer_index": 1,
+          "explanation": "Está en América."
+        },
+        {
+          "id": "HIST-002",
+          "difficulty": 1,
+          "prompt": "Primer presidente de México:",
+          "choices": [
+            "Benito Juárez",
+            "Guadalupe Victoria",
+            "Porfirio Díaz",
+            "Miguel Hidalgo"
+          ],
+          "answer_index": 1,
+          "explanation": "Guadalupe Victoria."
+        },
+        {
+          "id": "HIST-003",
+          "difficulty": 2,
+          "prompt": "La Revolución Mexicana inició en:",
+          "choices": [
+            "1810",
+            "1910",
+            "1920",
+            "1968"
+          ],
+          "answer_index": 1,
+          "explanation": "Inició en 1910."
+        },
+        {
+          "id": "HIST-004",
+          "difficulty": 2,
+          "prompt": "¿Qué civilización construyó Chichén Itzá?",
+          "choices": [
+            "Azteca",
+            "Maya",
+            "Olmeca",
+            "Inca"
+          ],
+          "answer_index": 1,
+          "explanation": "Maya."
+        },
+        {
+          "id": "HIST-005",
+          "difficulty": 3,
+          "prompt": "La Segunda Guerra Mundial terminó en:",
+          "choices": [
+            "1945",
+            "1939",
+            "1918",
+            "1955"
+          ],
+          "answer_index": 0,
+          "explanation": "Terminó en 1945."
+        },
+        {
+          "id": "HIST-006",
+          "difficulty": 3,
+          "prompt": "Documento que proclamó la independencia de EE.UU.:",
+          "choices": [
+            "Carta Magna",
+            "Declaración de Independencia",
+            "Tratado de Versalles",
+            "Constitución de Cádiz"
+          ],
+          "answer_index": 1,
+          "explanation": "Declaración de Independencia."
+        },
+        {
+          "id": "HIST-007",
+          "difficulty": 4,
+          "prompt": "La caída de Constantinopla (1453) suele marcar:",
+          "choices": [
+            "Inicio de la Revolución Industrial",
+            "Fin de la Edad Media",
+            "Descubrimiento de América",
+            "Inicio de la Ilustración"
+          ],
+          "answer_index": 1,
+          "explanation": "Fin de la Edad Media."
+        },
+        {
+          "id": "HIST-008",
+          "difficulty": 1,
+          "prompt": "¿Cuál fue una civilización antigua de México?",
+          "choices": [
+            "Maya",
+            "Vikinga",
+            "Romana",
+            "Egipcia"
+          ],
+          "answer_index": 0,
+          "explanation": "La civilización maya se desarrolló en Mesoamérica."
+        },
+        {
+          "id": "HIST-009",
+          "difficulty": 1,
+          "prompt": "¿Qué se celebra el 16 de septiembre en México?",
+          "choices": [
+            "Independencia",
+            "Revolución",
+            "Día de Muertos",
+            "Navidad"
+          ],
+          "answer_index": 0,
+          "explanation": "El 16 de septiembre se conmemora el inicio de la Independencia de México."
+        },
+        {
+          "id": "HIST-010",
+          "difficulty": 1,
+          "prompt": "¿Quién fue Miguel Hidalgo?",
+          "choices": [
+            "Un iniciador de la Independencia",
+            "Un emperador romano",
+            "Un astronauta",
+            "Un pintor renacentista"
+          ],
+          "answer_index": 0,
+          "explanation": "Miguel Hidalgo inició el movimiento de Independencia en 1810."
+        },
+        {
+          "id": "HIST-011",
+          "difficulty": 1,
+          "prompt": "¿Qué fuente se usa para conocer el pasado?",
+          "choices": [
+            "Documentos históricos",
+            "Basura sin revisar",
+            "Rumores",
+            "Adivinanzas"
+          ],
+          "answer_index": 0,
+          "explanation": "Los documentos ayudan a estudiar hechos pasados."
+        },
+        {
+          "id": "HIST-012",
+          "difficulty": 2,
+          "prompt": "¿En qué año inició la Independencia de México?",
+          "choices": [
+            "1810",
+            "1821",
+            "1910",
+            "1521"
+          ],
+          "answer_index": 0,
+          "explanation": "Inició en 1810."
+        },
+        {
+          "id": "HIST-013",
+          "difficulty": 2,
+          "prompt": "¿Qué cultura construyó Chichén Itzá?",
+          "choices": [
+            "Maya",
+            "Mexica",
+            "Inca",
+            "Olmeca"
+          ],
+          "answer_index": 0,
+          "explanation": "Chichén Itzá fue una ciudad maya."
+        },
+        {
+          "id": "HIST-014",
+          "difficulty": 2,
+          "prompt": "¿Qué evento ocurrió en México en 1910?",
+          "choices": [
+            "Revolución Mexicana",
+            "Independencia",
+            "Conquista de Tenochtitlan",
+            "Fundación de Roma"
+          ],
+          "answer_index": 0,
+          "explanation": "La Revolución Mexicana inició en 1910."
+        },
+        {
+          "id": "HIST-015",
+          "difficulty": 2,
+          "prompt": "¿Qué es una línea del tiempo?",
+          "choices": [
+            "Orden de eventos por fecha",
+            "Un mapa del clima",
+            "Una receta",
+            "Una canción"
+          ],
+          "answer_index": 0,
+          "explanation": "Organiza hechos en orden cronológico."
+        },
+        {
+          "id": "HIST-016",
+          "difficulty": 3,
+          "prompt": "¿En qué año terminó la Independencia de México?",
+          "choices": [
+            "1810",
+            "1821",
+            "1910",
+            "2000"
+          ],
+          "answer_index": 1,
+          "explanation": "La Independencia se consumó en 1821."
+        },
+        {
+          "id": "HIST-017",
+          "difficulty": 3,
+          "prompt": "¿Qué pueblo fundó México-Tenochtitlan?",
+          "choices": [
+            "Mexica",
+            "Maya",
+            "Inca",
+            "Fenicio"
+          ],
+          "answer_index": 0,
+          "explanation": "Los mexicas fundaron México-Tenochtitlan."
+        },
+        {
+          "id": "HIST-018",
+          "difficulty": 3,
+          "prompt": "¿Qué significa cronología?",
+          "choices": [
+            "Orden de hechos en el tiempo",
+            "Estudio de rocas",
+            "Medición del océano",
+            "Dibujo de mapas"
+          ],
+          "answer_index": 0,
+          "explanation": "Cronología es ordenar acontecimientos por tiempo."
+        },
+        {
+          "id": "HIST-019",
+          "difficulty": 3,
+          "prompt": "¿Quién fue Benito Juárez?",
+          "choices": [
+            "Presidente de México",
+            "Rey de España",
+            "Explorador vikingo",
+            "Faraón egipcio"
+          ],
+          "answer_index": 0,
+          "explanation": "Benito Juárez fue presidente de México."
+        },
+        {
+          "id": "HIST-020",
+          "difficulty": 4,
+          "prompt": "¿Qué documento consumó la Independencia de México en 1821?",
+          "choices": [
+            "Acta de Independencia",
+            "Constitución de Cádiz",
+            "Tratado de Versalles",
+            "Carta Magna inglesa"
+          ],
+          "answer_index": 0,
+          "explanation": "El Acta de Independencia del Imperio Mexicano se firmó en 1821."
+        },
+        {
+          "id": "HIST-021",
+          "difficulty": 4,
+          "prompt": "¿Qué etapa histórica siguió a la Conquista en México?",
+          "choices": [
+            "Virreinato",
+            "Revolución Industrial",
+            "Edad de Piedra",
+            "Imperio Romano"
+          ],
+          "answer_index": 0,
+          "explanation": "Después de la Conquista comenzó el periodo virreinal."
+        },
+        {
+          "id": "HIST-022",
+          "difficulty": 4,
+          "prompt": "¿Por qué son importantes las fuentes primarias?",
+          "choices": [
+            "Provienen de la época estudiada",
+            "Siempre son cuentos inventados",
+            "No tienen relación con hechos",
+            "Solo sirven para matemáticas"
+          ],
+          "answer_index": 0,
+          "explanation": "Las fuentes primarias son testimonios o documentos de la época."
+        },
+        {
+          "id": "HIST-023",
+          "difficulty": 4,
+          "prompt": "¿Cuál fue una causa de la Revolución Mexicana?",
+          "choices": [
+            "Desigualdad social",
+            "Exceso de océanos",
+            "La llegada a la Luna",
+            "La caída de Roma"
+          ],
+          "answer_index": 0,
+          "explanation": "La desigualdad social fue una de sus causas."
+        },
+        {
+          "id": "HIST-024",
+          "difficulty": 4,
+          "prompt": "¿Qué estudia la historia?",
+          "choices": [
+            "Los cambios de las sociedades en el tiempo",
+            "Solo los planetas",
+            "Solo las operaciones matemáticas",
+            "El clima de mañana"
+          ],
+          "answer_index": 0,
+          "explanation": "La historia estudia procesos y cambios humanos a través del tiempo."
+        }
+      ]
+    }
+  ]
+}

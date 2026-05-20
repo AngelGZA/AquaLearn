@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://cxhsxvpgl7sar"]
+
+[ext_resource type="Script" uid="uid://dbuinuw54kibk" path="res://scripts/MainMenu.gd" id="1_yqorp"]
+[ext_resource type="Texture2D" uid="uid://duk3843fp5yog" path="res://assets/backgrounds/Fondo_Main.jpeg" id="2_l72w3"]
+[ext_resource type="Texture2D" uid="uid://b7faa4r1hrp6" path="res://assets/ui/NameInput.png" id="3_826wr"]
+[ext_resource type="Texture2D" uid="uid://dmbtmio1khkt5" path="res://assets/ui/JugarBtn.png" id="4_ucygd"]
+[ext_resource type="Texture2D" uid="uid://d34k4d16pw0rl" path="res://assets/ui/SaveFishBtn.png" id="5_826wr"]
+[ext_resource type="Texture2D" uid="uid://cce7bmai2r3vf" path="res://assets/ui/Qbutton.png" id="6_ucygd"]
+[ext_resource type="Texture2D" uid="uid://css5hjfoo7fmf" path="res://assets/ui/Ebutton.png" id="7_mipys"]
+
+[node name="MainMenu" type="Control" unique_id=1082706751]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yqorp")
+
+[node name="Background" type="TextureRect" parent="." unique_id=104249974]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+scale = Vector2(0.8338247, 0.70438224)
+mouse_filter = 2
+texture = ExtResource("2_l72w3")
+stretch_mode = 1
+
+[node name="InputBox" type="TextureRect" parent="." unique_id=416189117]
+clip_contents = true
+layout_mode = 0
+offset_left = 329.0
+offset_top = 309.0
+offset_right = 960.0
+offset_bottom = 409.0
+scale = Vector2(1.0923082, 0.99831057)
+mouse_filter = 2
+texture = ExtResource("3_826wr")
+stretch_mode = 1
+
+[node name="NombreInput" type="LineEdit" parent="InputBox" unique_id=562371020]
+layout_mode = 0
+offset_left = 140.98584
+offset_top = 20.033844
+offset_right = 607.98584
+offset_bottom = 84.033844
+focus_neighbor_bottom = NodePath("../../BtnJugar")
+placeholder_text = "Tu Nombre"
+
+[node name="BtnJugar" type="TextureButton" parent="." unique_id=1842568182]
+self_modulate = Color(0.76612836, 1, 1, 1)
+layout_mode = 0
+offset_left = 315.00003
+offset_top = 390.0
+offset_right = 946.0
+offset_bottom = 546.0
+scale = Vector2(1.1198361, 1.18485)
+focus_neighbor_top = NodePath("../InputBox/NombreInput")
+focus_neighbor_bottom = NodePath("../BtnSalvaPez")
+texture_normal = ExtResource("4_ucygd")
+texture_pressed = ExtResource("4_ucygd")
+texture_hover = ExtResource("4_ucygd")
+
+[node name="BtnSalvaPez" type="TextureButton" parent="." unique_id=385209416]
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 0
+offset_left = 351.0
+offset_top = 478.0
+offset_right = 801.0
+offset_bottom = 578.0
+scale = Vector2(1.4487141, 1.1677376)
+focus_neighbor_top = NodePath("../BtnJugar")
+focus_neighbor_bottom = NodePath("../BtnCargarPreguntas")
+texture_normal = ExtResource("5_826wr")
+texture_pressed = ExtResource("5_826wr")
+texture_hover = ExtResource("5_826wr")
+
+[node name="BtnCargarPreguntas" type="TextureButton" parent="." unique_id=303501177]
+layout_mode = 0
+offset_left = 261.0
+offset_top = 606.00006
+offset_right = 1011.0
+offset_bottom = 706.00006
+scale = Vector2(1.1287185, 1.0440363)
+focus_neighbor_top = NodePath("../BtnSalvaPez")
+focus_neighbor_right = NodePath("../BtnEstadisticas")
+texture_normal = ExtResource("6_ucygd")
+texture_pressed = ExtResource("6_ucygd")
+texture_hover = ExtResource("6_ucygd")
+
+[node name="BtnEstadisticas" type="TextureButton" parent="." unique_id=521556525]
+layout_mode = 0
+offset_left = 671.0
+offset_top = 604.00006
+offset_right = 1421.0
+offset_bottom = 704.00006
+scale = Vector2(1.2272751, 1.1257627)
+focus_neighbor_left = NodePath("../BtnCargarPreguntas")
+focus_neighbor_top = NodePath("../BtnSalvaPez")
+texture_normal = ExtResource("7_mipys")
+texture_pressed = ExtResource("7_mipys")
+texture_hover = ExtResource("7_mipys")
+
+[node name="LoadQuestionsDialog" type="FileDialog" parent="." unique_id=1349677448]
+title = "Open a File"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.json")
+
+[node name="InfoDialog" type="AcceptDialog" parent="." unique_id=1115830673]
+
+[connection signal="text_submitted" from="InputBox/NombreInput" to="." method="_on_name_submitted"]
+[connection signal="pressed" from="BtnJugar" to="." method="_on_btn_jugar_pressed"]
+[connection signal="pressed" from="BtnSalvaPez" to="." method="_on_btn_salva_pez_pressed"]
+[connection signal="pressed" from="BtnCargarPreguntas" to="." method="_on_btn_cargar_preguntas_pressed"]
+[connection signal="pressed" from="BtnEstadisticas" to="." method="_on_btn_estadisticas_pressed"]
+[connection signal="file_selected" from="LoadQuestionsDialog" to="." method="_on_questions_file_selected"]
